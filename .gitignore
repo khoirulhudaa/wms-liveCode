@@ -1,0 +1,9 @@
+# Dependency (Folder library yang sangat besar, tidak perlu di-upload)
+node_modules/
+
+# Hasil Build / Kompilasi
+dist/
+build/
+
+# File Konfigurasi Rahasia (Jangan sampai bocor ke publik!)
+.env
